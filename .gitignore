@@ -1,0 +1,28 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary Files
+*.tmp
+*.log
+temp/
+tmp/
+
+# Environment and Secret Files
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Build Files
+dist/
+build/
