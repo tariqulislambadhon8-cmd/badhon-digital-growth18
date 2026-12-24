@@ -10,8 +10,8 @@ swp
 swo
 
 Temporary Files
-*.tmp
-*.log
+tmp
+log
 temp/
 tmp/
 
