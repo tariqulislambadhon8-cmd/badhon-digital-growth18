@@ -1,4 +1,4 @@
-# Badhon Digital Growth
+Badhon Digital Growth
 
 Welcome to Badhon Digital Growth!
 
