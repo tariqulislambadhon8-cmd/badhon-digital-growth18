@@ -1,3 +1,4 @@
+[Badhon Digital Growth](wide_colorful_professional_banner_for_badhon_digi.png)
 Badhon Digital Growth
 
 Welcome to Badhon Digital Growth!
